@@ -7,3 +7,5 @@ Team Members:
 3.pragatikhairnar (Scrum Master)
 4.KhushiWagh07 (Tester)
 project type: Team Project
+purpose:
+To provide digital information about guidance Kumbh Mela.
